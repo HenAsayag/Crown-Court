@@ -1,5 +1,7 @@
 # CROWN COURT
 
+**Play it:** https://henasayag.github.io/Crown-Court/
+
 *Rule the rim.*
 
 A **landscape** swipe-to-dunk arcade high-score chaser, played on its side. The canvas
